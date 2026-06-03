@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GRANDE FC | ジュニア・ジュニアユース育成クラブ</title>
+  <meta name="description" content="地域と共に、選手の未来を育てる。GRANDE FOOTBALL CLUBはU-12・U-15の子どもたちが、仲間と共に成長できる地域密着型サッカークラブです。" />
+
+  <!-- ============================================================
+    カスタマイズガイド（テンプレート販売用）
+    ---------------------------------------------------------------
+    クラブカラー  → style.css の :root --brand, --brand-dark を変更
+    クラブ名      → このファイル内「GRANDE FC」「GRANDE FOOTBALL CLUB」を一括置換
+    クラブロゴ    → .logo-mark の文字「G」を変更 or <img>タグに差し替え
+    写真          → data.js の各 img: "" に画像パスを指定
+    カテゴリー    → data.js の CATEGORY_DATA を編集
+    募集文        → data.js の RECRUIT_DATA を編集
+    パートナー    → data.js の PARTNER_DATA を編集
+    CMS化予定     → NEWS_DATA / ACTIVITY_DATA / RESULT_DATA / PLAYER_DATA
+  ============================================================ -->
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&family=Noto+Serif+JP:wght@400;700&family=DM+Sans:ital,wght@0,400;0,600;0,700;1,400&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============================================================
+       HEADER
+  ============================================================ -->
+  <header id="header">
+    <div class="header-inner container">
+      <a href="#" class="logo">
+        <span class="logo-mark">G</span>
+        <span class="logo-text">
+          <span class="logo-name">GRANDE FC</span>
+          <span class="logo-sub">FOOTBALL CLUB</span>
+        </span>
+      </a>
+
+      <nav class="nav-desktop">
+        <a href="#about">クラブの想い</a>
+        <a href="#activities">活動紹介</a>
+        <a href="#categories">カテゴリー</a>
+        <a href="#voices">保護者の声</a>
+        <a href="#recruit">選手募集</a>
+      </nav>
+
+      <a href="#trial" class="btn-trial-header">体験申込</a>
+
+      <button class="hamburger" id="hamburger" aria-label="メニューを開く">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <nav class="nav-mobile" id="mobileNav">
+      <a href="#about" class="mnav-item">クラブの想い</a>
+      <a href="#activities" class="mnav-item">活動紹介</a>
+      <a href="#exchange" class="mnav-item">交流プロジェクト</a>
+      <a href="#categories" class="mnav-item">カテゴリー</a>
+      <a href="#voices" class="mnav-item">保護者・OBの声</a>
+      <a href="#recruit" class="mnav-item">選手募集</a>
+      <a href="#partner" class="mnav-item">パートナー</a>
+      <a href="#trial" class="mnav-item mnav-cta">体験練習を申し込む</a>
+    </nav>
+  </header>
+
+  <!-- ============================================================
+       1. HERO
+  ============================================================ -->
+  <section id="hero">
+    <div class="hero-media">
+      <img
+        src="https://images.unsplash.com/photo-1560272564-c83b66b1ad12?w=1600&q=80&auto=format&fit=crop"
+        alt="子どもたちのサッカー"
+        class="hero-img"
+      />
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="hero-content container">
+      <p class="hero-label fade-in">Junior &amp; Junior Youth Football Club</p>
+      <h1 class="hero-copy fade-in delay-1">
+        地域と共に、<br />
+        <em>選手の未来</em>を育てる。
+      </h1>
+      <p class="hero-sub fade-in delay-2">
+        サッカーを通じて、子どもたちの「生きる力」を育む。<br />
+        GRANDE FCは地域に根ざした育成クラブです。
+      </p>
+      <div class="hero-btns fade-in delay-3">
+        <a href="#trial" class="btn-primary">体験練習を申し込む</a>
+        <a href="#about" class="btn-ghost">クラブについて</a>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span></span>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       NEWS TICKER
+  ============================================================ -->
+  <div class="news-ticker">
+    <span class="ticker-label">NEWS</span>
+    <div class="ticker-wrap">
+      <div class="ticker-track" id="tickerTrack"></div>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       2. クラブの想い
+  ============================================================ -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-img-col scroll-reveal">
+          <div class="about-img-main">
+            <img
+              src="https://images.unsplash.com/photo-1551958219-acbc9e98ecb4?w=800&q=80&auto=format&fit=crop"
+              alt="練習風景"
+            />
+          </div>
+          <div class="about-img-sub">
+            <img
+              src="https://images.unsplash.com/photo-1517466787929-bc90951d0974?w=400&q=80&auto=format&fit=crop"
+              alt="コーチと選手"
+            />
+          </div>
+        </div>
+        <div class="about-text-col">
+          <div class="scroll-reveal">
+            <p class="section-label">CLUB PHILOSOPHY</p>
+            <h2 class="section-title">クラブの<em>想い</em></h2>
+          </div>
+          <div class="about-philosophy scroll-reveal delay-1">
+            <div class="philo-item">
+              <span class="philo-num">01</span>
+              <div>
+                <h3>育成への想い</h3>
+                <p>技術より先に、人間性を育てる。試合に勝つことよりも、負けた時にどう立ち向かうかを大切にしています。サッカーは人生の縮図です。</p>
+              </div>
+            </div>
+            <div class="philo-item">
+              <span class="philo-num">02</span>
+              <div>
+                <h3>地域とのつながり</h3>
+                <p>このクラブは地域の宝です。保護者・学校・地元企業・行政と連携し、子どもたちが安心して成長できる環境を地域全体でつくります。</p>
+              </div>
+            </div>
+            <div class="philo-item">
+              <span class="philo-num">03</span>
+              <div>
+                <h3>人間的な成長</h3>
+                <p>挨拶・感謝・責任。グラウンドの外でも輝ける人間を育てる。それがGRANDE FCの変わらない信念です。</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       3. 活動紹介
+  ============================================================ -->
+  <section id="activities" class="section section-tint">
+    <div class="container">
+      <div class="section-header scroll-reveal">
+        <p class="section-label">ACTIVITIES</p>
+        <h2 class="section-title">毎日の<em>活動</em></h2>
+        <p class="section-lead">練習・試合・合宿・地域イベント。子どもたちの毎日が輝いています。</p>
+      </div>
+      <div class="activity-grid" id="activityGrid"></div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       4. 交流プロジェクト
+  ============================================================ -->
+  <section id="exchange" class="section section-green">
+    <div class="container">
+      <div class="exchange-inner">
+        <div class="scroll-reveal">
+          <p class="section-label light">EXCHANGE PROJECT</p>
+          <h2 class="section-title light">交流が、<em>選手を広げる</em>。</h2>
+          <p class="exchange-lead">クラブの外に出ることで、子どもたちは大きく成長します。他クラブとの交流試合、地域清掃活動、小学校訪問など、サッカー以外の経験を積む機会を大切にしています。</p>
+        </div>
+        <div class="exchange-cards" id="exchangeCards"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       5. カテゴリー
+  ============================================================ -->
+  <section id="categories" class="section">
+    <div class="container">
+      <div class="section-header scroll-reveal">
+        <p class="section-label">CATEGORY</p>
+        <h2 class="section-title">カテゴリー<em>紹介</em></h2>
+        <p class="section-lead">年代に合わせた最適なプログラムで、一人ひとりの成長をサポートします。</p>
+      </div>
+      <div class="category-grid" id="categoryGrid"></div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       6. 保護者・OBの声
+  ============================================================ -->
+  <section id="voices" class="section section-tint">
+    <div class="container">
+      <div class="section-header scroll-reveal">
+        <p class="section-label">VOICES</p>
+        <h2 class="section-title">保護者・OBの<em>声</em></h2>
+      </div>
+      <div class="voices-grid" id="voicesGrid"></div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       7. 選手募集
+  ============================================================ -->
+  <section id="recruit" class="section">
+    <div class="container">
+      <div class="recruit-wrap scroll-reveal">
+        <div class="recruit-img">
+          <img
+            src="https://images.unsplash.com/photo-1431324155629-1a6deb1dec8d?w=800&q=80&auto=format&fit=crop"
+            alt="選手募集"
+          />
+        </div>
+        <div class="recruit-body" id="recruitBody"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       8. パートナー企業
+  ============================================================ -->
+  <section id="partner" class="section section-tint">
+    <div class="container">
+      <div class="section-header scroll-reveal">
+        <p class="section-label">PARTNER</p>
+        <h2 class="section-title">地域の<em>仲間たち</em></h2>
+        <p class="section-lead">地域の企業・団体の皆様に支えていただいています。</p>
+      </div>
+      <div class="partner-grid" id="partnerGrid"></div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       FOOTER
+  ============================================================ -->
+  <footer id="footer">
+    <div class="footer-trial" id="trial">
+      <div class="container">
+        <h2 class="footer-trial-title">
+          まずは<em>体験練習</em>から。<br />
+          <span>未経験者も大歓迎です。</span>
+        </h2>
+        <a href="#" class="btn-primary btn-large">体験練習を申し込む →</a>
+        <p class="footer-trial-note">※ 費用・用具なし・保護者同伴で参加いただけます</p>
+      </div>
+    </div>
+
+    <div class="footer-main">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <span class="footer-logo">GRANDE FC</span>
+            <p class="footer-desc">地域と共に、選手の未来を育てる。<br />ジュニア・ジュニアユース育成クラブ</p>
+            <div class="footer-sns">
+              <a href="#" aria-label="Instagram" class="sns-link">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.5" fill="currentColor"/></svg>
+              </a>
+              <a href="#" aria-label="Twitter/X" class="sns-link">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+              </a>
+              <a href="#" aria-label="YouTube" class="sns-link">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="footer-nav-group">
+            <h4>クラブ情報</h4>
+            <a href="#about">クラブの想い</a>
+            <a href="#activities">活動紹介</a>
+            <a href="#categories">カテゴリー</a>
+            <a href="#recruit">選手募集</a>
+          </div>
+
+          <div class="footer-nav-group">
+            <h4>お問い合わせ</h4>
+            <p class="footer-contact-item">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 014.11 11.9a19.79 19.79 0 01-3.07-8.67A2 2 0 013.11 1h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L7.09 8.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+              000-0000-0000
+            </p>
+            <p class="footer-contact-item">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              info@grande-fc.example
+            </p>
+            <p class="footer-contact-item">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              〒000-0000 ○○市○○町1-2-3
+            </p>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>© 2025 GRANDE FOOTBALL CLUB. All Rights Reserved.</p>
+          <p class="footer-note">※このサイトはテンプレートサンプルです。</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
